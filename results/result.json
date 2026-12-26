@@ -1,0 +1,17 @@
+{
+ "name": "phys_slot_attention",
+ "group": "PHYS",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the reference",
+ "metric": "foreground ARI",
+ "value": 0.7286,
+ "chance": -0.0001,
+ "first10_loss": 0.08512,
+ "last10_loss": 0.01694,
+ "gpu_h": 0.133,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 14:37",
+ "notes": "Slot Attention autoencoder (Locatello et al. 2020), own PyTorch code, 6 slots, 3 iterations, spatial broadcast decoder; 20000 training scenes, batch 32; seed 777"
+}
